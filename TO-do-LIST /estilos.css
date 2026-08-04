@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(2, 2, 94);
+    color:rgb(148, 148, 146);
+    text-align: center ;
+
+    
+}
+
+#mensaje{
+    display: none;
+}
